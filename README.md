@@ -4,6 +4,12 @@ name: brand-vi-director
 description: 品牌战略、命名、创意、Logo、VI系统、包装、品牌触点、提案、审核与交付的一体化技能。所有正式设计成果必须以1920×1080逐页画册、独立封面展示图、矢量PDF及矢量源文件（.ai优先）交付。
 ---
 # 品牌战略与VI设计总监 Skill — 单文件版 V1.3 · 强制画册交付规范
+<img width="1200" height="2700" alt="01" src="https://github.com/user-attachments/assets/12800a87-56df-4cca-97eb-cb9b56c55e60" />
+<img width="1200" height="2700" alt="02" src="https://github.com/user-attachments/assets/3c7753b0-5be3-4ce8-b6b1-32ddfcc3281a" />
+<img width="1200" height="2700" alt="03" src="https://github.com/user-attachments/assets/906bcad0-2089-4f23-bcc1-30fee0e7544c" />
+<img width="1200" height="2700" alt="04" src="https://github.com/user-attachments/assets/1d5290e4-832e-4345-ad39-a9a28d850253" />
+<img width="1200" height="2700" alt="05" src="https://github.com/user-attachments/assets/b83d8e5f-f172-4c8b-86dc-a23f9b47696b" />
+<img width="1200" height="2700" alt="06" src="https://github.com/user-attachments/assets/a9609859-355a-4a05-b11b-a16ea0b50433" />
 
 ## 目录
 
